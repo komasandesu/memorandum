@@ -23,10 +23,10 @@ const Footer = () => {
     >
       <Container maxWidth="lg">
         <Box
-          display="flex"
-          justifyContent="space-between" // 左右に配置
-          alignItems="center"
           sx={{
+            display: "flex",
+            justifyContent: "space-between", // 左右に配置
+            alignItems: "center",
             flexDirection: "row", // 横に配置
             gap: 2,
           }}
